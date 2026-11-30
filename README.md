@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 32개
+## CS 학습 기록 · 33개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-11-30 · [Kafka Consumer Group과 리밸런싱](Data-Engineering/Kafka/data-kafka-consumers.md)
 - 2026-11-29 · [CI/CD와 배포 파이프라인](DevOps/Delivery/devops-cicd.md)
 - 2026-11-28 · [정렬과 안정성](Algorithm/Sort/algo-sorting.md)
 - 2026-11-27 · [해시 테이블과 충돌 처리](Data-Structure/Hash/ds-hash-table.md)
 - 2026-11-26 · [AOP와 프록시](Spring/Spring-Core/spring-aop.md)
-- 2026-11-25 · [GC와 객체 도달 가능성](Java/JVM/java-gc.md)
 
 ### 운영체제 · 9개
 
@@ -73,8 +73,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [컨테이너 자원과 격리](DevOps/Container/devops-container-resources.md)
 - [Docker 이미지와 컨테이너](DevOps/Container/devops-docker.md)
 
-### 데이터 엔지니어링 · 2개
+### 데이터 엔지니어링 · 3개
 
+- [Kafka Consumer Group과 리밸런싱](Data-Engineering/Kafka/data-kafka-consumers.md)
 - [Kafka 파티션과 로그](Data-Engineering/Kafka/data-kafka-storage.md)
 - [배치와 스트림 처리](Data-Engineering/Pipeline/data-batch-stream.md)
 <!-- CS-PUBLISHER:END -->

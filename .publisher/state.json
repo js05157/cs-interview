@@ -758,6 +758,25 @@
       "published_date": "2026-11-29",
       "content_hash": "4cc4252521f6cbb346b7357e540dfae458b123ca887e76564ef9b487c90701a3",
       "render_version": 3
+    },
+    "data-kafka-consumers": {
+      "topic_id": "data-kafka-consumers",
+      "title_ko": "Kafka Consumer Group과 리밸런싱",
+      "category": "Data-Engineering",
+      "subcategory": "Kafka",
+      "target_path": "Data-Engineering/Kafka/data-kafka-consumers.md",
+      "post_path": "blog/_posts/2026-11-30-data-kafka-consumers.md",
+      "permalink": "/topics/data-kafka-consumers/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Data-Engineering/Kafka/data-kafka-consumers.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/data-kafka-consumers/",
+      "published_date": "2026-11-30",
+      "content_hash": "4cc06a183ecb6475c3fe3583bb9dcaa21cd1692f7efaa2e710a85a8324666abc",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
