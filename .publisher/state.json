@@ -777,6 +777,25 @@
       "published_date": "2026-11-30",
       "content_hash": "4cc06a183ecb6475c3fe3583bb9dcaa21cd1692f7efaa2e710a85a8324666abc",
       "render_version": 3
+    },
+    "os-io-models": {
+      "topic_id": "os-io-models",
+      "title_ko": "블로킹과 논블로킹 I/O",
+      "category": "Operating-System",
+      "subcategory": "IO",
+      "target_path": "Operating-System/IO/os-io-models.md",
+      "post_path": "blog/_posts/2026-12-02-os-io-models.md",
+      "permalink": "/topics/os-io-models/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Operating-System/IO/os-io-models.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/os-io-models/",
+      "published_date": "2026-12-02",
+      "content_hash": "eda7ce3a0c43bc00a2b825c2bfae49f4cd97300f930803843ec46c816817c636",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -807,7 +826,8 @@
     "40647f4c-2c25-8132-935d-fa622da0777a:Kernel": "42047f4c-2c25-813c-a589-de1551e03dd1",
     "41347f4c-2c25-8171-945c-d5e969ce493a:Hash": "42547f4c-2c25-817d-b8ad-d0f0bbf5e6a2",
     "41447f4c-2c25-8116-ad3e-ca5e8b799ec5:Sort": "42647f4c-2c25-8185-bbab-ff9443ce6a6e",
-    "41547f4c-2c25-810f-8a18-cbc08fff2f25:Delivery": "42747f4c-2c25-818c-b9e8-d61be351578b"
+    "41547f4c-2c25-810f-8a18-cbc08fff2f25:Delivery": "42747f4c-2c25-818c-b9e8-d61be351578b",
+    "40647f4c-2c25-8132-935d-fa622da0777a:IO": "42947f4c-2c25-81fd-8ac4-d71c5f09e665"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
