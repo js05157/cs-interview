@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 34개
+## CS 학습 기록 · 35개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-03 · [TCP 신뢰성과 흐름 제어](Network/TCP-IP/net-tcp-reliability.md)
 - 2026-12-02 · [블로킹과 논블로킹 I/O](Operating-System/IO/os-io-models.md)
 - 2026-11-30 · [Kafka Consumer Group과 리밸런싱](Data-Engineering/Kafka/data-kafka-consumers.md)
 - 2026-11-29 · [CI/CD와 배포 파이프라인](DevOps/Delivery/devops-cicd.md)
 - 2026-11-28 · [정렬과 안정성](Algorithm/Sort/algo-sorting.md)
-- 2026-11-27 · [해시 테이블과 충돌 처리](Data-Structure/Hash/ds-hash-table.md)
 
 ### 운영체제 · 10개
 
@@ -29,8 +29,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [컨텍스트 스위칭](Operating-System/Process/os-context-switch.md)
 - [프로세스와 스레드](Operating-System/Process/os-process-thread.md)
 
-### 네트워크 · 3개
+### 네트워크 · 4개
 
+- [TCP 신뢰성과 흐름 제어](Network/TCP-IP/net-tcp-reliability.md)
 - [TCP 연결 수립과 종료](Network/TCP-IP/net-handshake.md)
 - [DNS 조회와 캐싱](Network/DNS/net-dns.md)
 - [TCP/IP 계층과 패킷 전달](Network/TCP-IP/net-tcp-ip.md)
