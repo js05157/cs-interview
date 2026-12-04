@@ -823,6 +823,25 @@
       ],
       "source_content_hash": "af9b020e0851afb10a9f401ee8dc812a21bd7e38b68d8b8456a011ca185d0b81",
       "render_version": 3
+    },
+    "db-locking": {
+      "topic_id": "db-locking",
+      "title_ko": "DB 락과 동시성 제어",
+      "category": "Database",
+      "subcategory": "Transaction",
+      "target_path": "Database/Transaction/db-locking.md",
+      "post_path": "blog/_posts/2026-12-04-db-locking.md",
+      "permalink": "/topics/db-locking/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Database/Transaction/db-locking.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/db-locking/",
+      "published_date": "2026-12-04",
+      "content_hash": "ef262270c12496f91eb5b76d3a209092dbf156006cc43e0603989933e85d0ff9",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
