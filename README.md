@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 36개
+## CS 학습 기록 · 37개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-05 · [GC 로그와 튜닝 판단](Java/JVM/java-gc-tuning.md)
 - 2026-12-04 · [DB 락과 동시성 제어](Database/Transaction/db-locking.md)
 - 2026-12-03 · [TCP 신뢰성과 흐름 제어](Network/TCP-IP/net-tcp-reliability.md)
 - 2026-12-02 · [블로킹과 논블로킹 I/O](Operating-System/IO/os-io-models.md)
 - 2026-11-30 · [Kafka Consumer Group과 리밸런싱](Data-Engineering/Kafka/data-kafka-consumers.md)
-- 2026-11-29 · [CI/CD와 배포 파이프라인](DevOps/Delivery/devops-cicd.md)
 
 ### 운영체제 · 10개
 
@@ -43,8 +43,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [트랜잭션 격리 수준](Database/Transaction/db-isolation.md)
 - [트랜잭션과 ACID](Database/Transaction/db-acid.md)
 
-### Java · 3개
+### Java · 4개
 
+- [GC 로그와 튜닝 판단](Java/JVM/java-gc-tuning.md)
 - [GC와 객체 도달 가능성](Java/JVM/java-gc.md)
 - [클래스 로딩과 초기화](Java/JVM/java-class-loading.md)
 - [JVM 메모리 구조](Java/JVM/java-jvm-memory.md)
