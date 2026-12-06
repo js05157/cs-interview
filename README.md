@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 37개
+## CS 학습 기록 · 38개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-06 · [선언적 트랜잭션과 전파](Spring/Spring-Core/spring-transactions.md)
 - 2026-12-05 · [GC 로그와 튜닝 판단](Java/JVM/java-gc-tuning.md)
 - 2026-12-04 · [DB 락과 동시성 제어](Database/Transaction/db-locking.md)
 - 2026-12-03 · [TCP 신뢰성과 흐름 제어](Network/TCP-IP/net-tcp-reliability.md)
 - 2026-12-02 · [블로킹과 논블로킹 I/O](Operating-System/IO/os-io-models.md)
-- 2026-11-30 · [Kafka Consumer Group과 리밸런싱](Data-Engineering/Kafka/data-kafka-consumers.md)
 
 ### 운영체제 · 10개
 
@@ -50,8 +50,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [클래스 로딩과 초기화](Java/JVM/java-class-loading.md)
 - [JVM 메모리 구조](Java/JVM/java-jvm-memory.md)
 
-### Spring / JPA · 3개
+### Spring / JPA · 4개
 
+- [선언적 트랜잭션과 전파](Spring/Spring-Core/spring-transactions.md)
 - [AOP와 프록시](Spring/Spring-Core/spring-aop.md)
 - [Bean 스코프와 생명주기](Spring/Spring-Core/spring-bean-lifecycle.md)
 - [IoC와 의존성 주입](Spring/Spring-Core/spring-ioc-di.md)

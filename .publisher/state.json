@@ -861,6 +861,33 @@
       "published_date": "2026-12-05",
       "content_hash": "84484f3016d77040a5ef61310354b37eb8fe5b31c90bbabd88255a88ba5cbc1e",
       "render_version": 3
+    },
+    "spring-transactions": {
+      "topic_id": "spring-transactions",
+      "title_ko": "선언적 트랜잭션과 전파",
+      "category": "Spring",
+      "subcategory": "Spring-Core",
+      "target_path": "Spring/Spring-Core/spring-transactions.md",
+      "post_path": "blog/_posts/2026-12-06-spring-transactions.md",
+      "permalink": "/topics/spring-transactions/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Spring/Spring-Core/spring-transactions.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/spring-transactions/",
+      "published_date": "2026-12-06",
+      "content_hash": "ac1b55a949ed88765e6ad1118d39a7f17a1a222d4a4ec931c2d27f53b7442a20",
+      "assets": [
+        {
+          "source": "assets/diagrams/spring-transactions.svg",
+          "target": "blog/assets/diagrams/spring-transactions.svg",
+          "sha256": "e2b434b40b5ca134235dcf949424337ed44bccca1f97de4efb874e37d4d56a48"
+        }
+      ],
+      "source_content_hash": "6d3645eb106a6db1b24363e4bc27ed65b409420c9b11d3a267798842c5db5e3b",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
