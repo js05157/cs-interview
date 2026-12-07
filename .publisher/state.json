@@ -888,6 +888,25 @@
       ],
       "source_content_hash": "6d3645eb106a6db1b24363e4bc27ed65b409420c9b11d3a267798842c5db5e3b",
       "render_version": 3
+    },
+    "ds-tree": {
+      "topic_id": "ds-tree",
+      "title_ko": "트리와 이진 탐색 트리",
+      "category": "Data-Structure",
+      "subcategory": "Tree",
+      "target_path": "Data-Structure/Tree/ds-tree.md",
+      "post_path": "blog/_posts/2026-12-07-ds-tree.md",
+      "permalink": "/topics/ds-tree/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Data-Structure/Tree/ds-tree.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/ds-tree/",
+      "published_date": "2026-12-07",
+      "content_hash": "968006dcaf268bed3b75398d5cd136fb09f4002eb066df7a158f2cd0c5a08276",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -919,7 +938,8 @@
     "41347f4c-2c25-8171-945c-d5e969ce493a:Hash": "42547f4c-2c25-817d-b8ad-d0f0bbf5e6a2",
     "41447f4c-2c25-8116-ad3e-ca5e8b799ec5:Sort": "42647f4c-2c25-8185-bbab-ff9443ce6a6e",
     "41547f4c-2c25-810f-8a18-cbc08fff2f25:Delivery": "42747f4c-2c25-818c-b9e8-d61be351578b",
-    "40647f4c-2c25-8132-935d-fa622da0777a:IO": "42947f4c-2c25-81fd-8ac4-d71c5f09e665"
+    "40647f4c-2c25-8132-935d-fa622da0777a:IO": "42947f4c-2c25-81fd-8ac4-d71c5f09e665",
+    "41347f4c-2c25-8171-945c-d5e969ce493a:Tree": "42f47f4c-2c25-81d1-bb98-dce98e348052"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
