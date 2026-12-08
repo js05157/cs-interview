@@ -907,6 +907,25 @@
       "published_date": "2026-12-07",
       "content_hash": "968006dcaf268bed3b75398d5cd136fb09f4002eb066df7a158f2cd0c5a08276",
       "render_version": 3
+    },
+    "net-congestion": {
+      "topic_id": "net-congestion",
+      "title_ko": "TCP 혼잡 제어",
+      "category": "Network",
+      "subcategory": "TCP-IP",
+      "target_path": "Network/TCP-IP/net-congestion.md",
+      "post_path": "blog/_posts/2026-12-08-net-congestion.md",
+      "permalink": "/topics/net-congestion/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Network/TCP-IP/net-congestion.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/net-congestion/",
+      "published_date": "2026-12-08",
+      "content_hash": "5db4f40035ef2f7b1cbb720c2c922c9b9941ec387b04392cdf5df1747266c24f",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {

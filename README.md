@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 39개
+## CS 학습 기록 · 40개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-08 · [TCP 혼잡 제어](Network/TCP-IP/net-congestion.md)
 - 2026-12-07 · [트리와 이진 탐색 트리](Data-Structure/Tree/ds-tree.md)
 - 2026-12-06 · [선언적 트랜잭션과 전파](Spring/Spring-Core/spring-transactions.md)
 - 2026-12-05 · [GC 로그와 튜닝 판단](Java/JVM/java-gc-tuning.md)
 - 2026-12-04 · [DB 락과 동시성 제어](Database/Transaction/db-locking.md)
-- 2026-12-03 · [TCP 신뢰성과 흐름 제어](Network/TCP-IP/net-tcp-reliability.md)
 
 ### 운영체제 · 10개
 
@@ -29,8 +29,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [컨텍스트 스위칭](Operating-System/Process/os-context-switch.md)
 - [프로세스와 스레드](Operating-System/Process/os-process-thread.md)
 
-### 네트워크 · 4개
+### 네트워크 · 5개
 
+- [TCP 혼잡 제어](Network/TCP-IP/net-congestion.md)
 - [TCP 신뢰성과 흐름 제어](Network/TCP-IP/net-tcp-reliability.md)
 - [TCP 연결 수립과 종료](Network/TCP-IP/net-handshake.md)
 - [DNS 조회와 캐싱](Network/DNS/net-dns.md)
