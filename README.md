@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 40개
+## CS 학습 기록 · 41개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-09 · [B-Tree 인덱스](Database/Index/db-btree-index.md)
 - 2026-12-08 · [TCP 혼잡 제어](Network/TCP-IP/net-congestion.md)
 - 2026-12-07 · [트리와 이진 탐색 트리](Data-Structure/Tree/ds-tree.md)
 - 2026-12-06 · [선언적 트랜잭션과 전파](Spring/Spring-Core/spring-transactions.md)
 - 2026-12-05 · [GC 로그와 튜닝 판단](Java/JVM/java-gc-tuning.md)
-- 2026-12-04 · [DB 락과 동시성 제어](Database/Transaction/db-locking.md)
 
 ### 운영체제 · 10개
 
@@ -37,8 +37,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [DNS 조회와 캐싱](Network/DNS/net-dns.md)
 - [TCP/IP 계층과 패킷 전달](Network/TCP-IP/net-tcp-ip.md)
 
-### 데이터베이스 · 4개
+### 데이터베이스 · 5개
 
+- [B-Tree 인덱스](Database/Index/db-btree-index.md)
 - [DB 락과 동시성 제어](Database/Transaction/db-locking.md)
 - [MVCC와 스냅샷](Database/Transaction/db-mvcc.md)
 - [트랜잭션 격리 수준](Database/Transaction/db-isolation.md)
