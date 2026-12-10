@@ -953,6 +953,25 @@
       ],
       "source_content_hash": "7b4ac9235457f5c9789b7e71806b9e19874b8a1e0806e1ec9a966aadf61996fa",
       "render_version": 3
+    },
+    "java-equals-hashcode": {
+      "topic_id": "java-equals-hashcode",
+      "title_ko": "equals와 hashCode 계약",
+      "category": "Java",
+      "subcategory": "Language",
+      "target_path": "Java/Language/java-equals-hashcode.md",
+      "post_path": "blog/_posts/2026-12-11-java-equals-hashcode.md",
+      "permalink": "/topics/java-equals-hashcode/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Java/Language/java-equals-hashcode.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/java-equals-hashcode/",
+      "published_date": "2026-12-11",
+      "content_hash": "554eb2116ac8de95d6c854fa04d887320bf3eb1e4f3bb7d5b128df5c4d4bd4b4",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -986,7 +1005,8 @@
     "41547f4c-2c25-810f-8a18-cbc08fff2f25:Delivery": "42747f4c-2c25-818c-b9e8-d61be351578b",
     "40647f4c-2c25-8132-935d-fa622da0777a:IO": "42947f4c-2c25-81fd-8ac4-d71c5f09e665",
     "41347f4c-2c25-8171-945c-d5e969ce493a:Tree": "42f47f4c-2c25-81d1-bb98-dce98e348052",
-    "41047f4c-2c25-81e7-a907-c8ad86beacf7:Index": "43147f4c-2c25-81d4-954d-ff5723a09607"
+    "41047f4c-2c25-81e7-a907-c8ad86beacf7:Index": "43147f4c-2c25-81d4-954d-ff5723a09607",
+    "41147f4c-2c25-81dc-8f45-f487b5ad1761:Language": "43247f4c-2c25-81ed-a6a1-c9ae206336d1"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
