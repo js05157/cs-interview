@@ -972,6 +972,25 @@
       "published_date": "2026-12-11",
       "content_hash": "554eb2116ac8de95d6c854fa04d887320bf3eb1e4f3bb7d5b128df5c4d4bd4b4",
       "render_version": 3
+    },
+    "spring-boot-autoconfig": {
+      "topic_id": "spring-boot-autoconfig",
+      "title_ko": "Spring Boot 자동 설정",
+      "category": "Spring",
+      "subcategory": "Spring-Boot",
+      "target_path": "Spring/Spring-Boot/spring-boot-autoconfig.md",
+      "post_path": "blog/_posts/2026-12-12-spring-boot-autoconfig.md",
+      "permalink": "/topics/spring-boot-autoconfig/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Spring/Spring-Boot/spring-boot-autoconfig.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/spring-boot-autoconfig/",
+      "published_date": "2026-12-12",
+      "content_hash": "f4bee083fd22861b70884f2fc6197a73152b0bd44388e5c244248ef01336146e",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -1006,7 +1025,8 @@
     "40647f4c-2c25-8132-935d-fa622da0777a:IO": "42947f4c-2c25-81fd-8ac4-d71c5f09e665",
     "41347f4c-2c25-8171-945c-d5e969ce493a:Tree": "42f47f4c-2c25-81d1-bb98-dce98e348052",
     "41047f4c-2c25-81e7-a907-c8ad86beacf7:Index": "43147f4c-2c25-81d4-954d-ff5723a09607",
-    "41147f4c-2c25-81dc-8f45-f487b5ad1761:Language": "43247f4c-2c25-81ed-a6a1-c9ae206336d1"
+    "41147f4c-2c25-81dc-8f45-f487b5ad1761:Language": "43247f4c-2c25-81ed-a6a1-c9ae206336d1",
+    "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-Boot": "43347f4c-2c25-81c3-8bcc-eafb3fa4014c"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
