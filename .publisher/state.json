@@ -991,6 +991,33 @@
       "published_date": "2026-12-12",
       "content_hash": "f4bee083fd22861b70884f2fc6197a73152b0bd44388e5c244248ef01336146e",
       "render_version": 3
+    },
+    "ds-balanced-tree": {
+      "topic_id": "ds-balanced-tree",
+      "title_ko": "균형 이진 탐색 트리",
+      "category": "Data-Structure",
+      "subcategory": "Tree",
+      "target_path": "Data-Structure/Tree/ds-balanced-tree.md",
+      "post_path": "blog/_posts/2026-12-13-ds-balanced-tree.md",
+      "permalink": "/topics/ds-balanced-tree/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Data-Structure/Tree/ds-balanced-tree.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/ds-balanced-tree/",
+      "published_date": "2026-12-13",
+      "content_hash": "83f8e2a309a484878d0ccf3d21acb00a90864bd34c2fb49242354c7dbabb52f0",
+      "assets": [
+        {
+          "source": "assets/diagrams/ds-balanced-tree.svg",
+          "target": "blog/assets/diagrams/ds-balanced-tree.svg",
+          "sha256": "e0a33192fae5d9415306c4be8722ecb5f892970a23a027885695bfb12cfde0d2"
+        }
+      ],
+      "source_content_hash": "1ed35b3f87b71c06cb03d5937ab17b0c6dcbf8333d27b06bb444b8461baf5a94",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {

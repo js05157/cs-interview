@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 43개
+## CS 학습 기록 · 44개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-13 · [균형 이진 탐색 트리](Data-Structure/Tree/ds-balanced-tree.md)
 - 2026-12-12 · [Spring Boot 자동 설정](Spring/Spring-Boot/spring-boot-autoconfig.md)
 - 2026-12-11 · [equals와 hashCode 계약](Java/Language/java-equals-hashcode.md)
 - 2026-12-09 · [B-Tree 인덱스](Database/Index/db-btree-index.md)
 - 2026-12-08 · [TCP 혼잡 제어](Network/TCP-IP/net-congestion.md)
-- 2026-12-07 · [트리와 이진 탐색 트리](Data-Structure/Tree/ds-tree.md)
 
 ### 운영체제 · 10개
 
@@ -61,8 +61,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [Bean 스코프와 생명주기](Spring/Spring-Core/spring-bean-lifecycle.md)
 - [IoC와 의존성 주입](Spring/Spring-Core/spring-ioc-di.md)
 
-### 자료구조 · 4개
+### 자료구조 · 5개
 
+- [균형 이진 탐색 트리](Data-Structure/Tree/ds-balanced-tree.md)
 - [트리와 이진 탐색 트리](Data-Structure/Tree/ds-tree.md)
 - [해시 테이블과 충돌 처리](Data-Structure/Hash/ds-hash-table.md)
 - [스택과 큐](Data-Structure/Linear/ds-stack-queue.md)
