@@ -1018,6 +1018,25 @@
       ],
       "source_content_hash": "1ed35b3f87b71c06cb03d5937ab17b0c6dcbf8333d27b06bb444b8461baf5a94",
       "render_version": 3
+    },
+    "net-udp": {
+      "topic_id": "net-udp",
+      "title_ko": "UDP와 전송 계층 선택",
+      "category": "Network",
+      "subcategory": "TCP-IP",
+      "target_path": "Network/TCP-IP/net-udp.md",
+      "post_path": "blog/_posts/2026-12-15-net-udp.md",
+      "permalink": "/topics/net-udp/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Network/TCP-IP/net-udp.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/net-udp/",
+      "published_date": "2026-12-15",
+      "content_hash": "7a5db262201d6bbbccaa36d66a543db5fbb499d93544af33f6cfa37cde3ef18e",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {

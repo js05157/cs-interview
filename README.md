@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 44개
+## CS 학습 기록 · 45개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-15 · [UDP와 전송 계층 선택](Network/TCP-IP/net-udp.md)
 - 2026-12-13 · [균형 이진 탐색 트리](Data-Structure/Tree/ds-balanced-tree.md)
 - 2026-12-12 · [Spring Boot 자동 설정](Spring/Spring-Boot/spring-boot-autoconfig.md)
 - 2026-12-11 · [equals와 hashCode 계약](Java/Language/java-equals-hashcode.md)
 - 2026-12-09 · [B-Tree 인덱스](Database/Index/db-btree-index.md)
-- 2026-12-08 · [TCP 혼잡 제어](Network/TCP-IP/net-congestion.md)
 
 ### 운영체제 · 10개
 
@@ -29,8 +29,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [컨텍스트 스위칭](Operating-System/Process/os-context-switch.md)
 - [프로세스와 스레드](Operating-System/Process/os-process-thread.md)
 
-### 네트워크 · 5개
+### 네트워크 · 6개
 
+- [UDP와 전송 계층 선택](Network/TCP-IP/net-udp.md)
 - [TCP 혼잡 제어](Network/TCP-IP/net-congestion.md)
 - [TCP 신뢰성과 흐름 제어](Network/TCP-IP/net-tcp-reliability.md)
 - [TCP 연결 수립과 종료](Network/TCP-IP/net-handshake.md)
