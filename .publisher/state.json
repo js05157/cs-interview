@@ -1037,6 +1037,25 @@
       "published_date": "2026-12-15",
       "content_hash": "7a5db262201d6bbbccaa36d66a543db5fbb499d93544af33f6cfa37cde3ef18e",
       "render_version": 3
+    },
+    "db-composite-index": {
+      "topic_id": "db-composite-index",
+      "title_ko": "복합 인덱스와 커버링 인덱스",
+      "category": "Database",
+      "subcategory": "Index",
+      "target_path": "Database/Index/db-composite-index.md",
+      "post_path": "blog/_posts/2026-12-16-db-composite-index.md",
+      "permalink": "/topics/db-composite-index/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Database/Index/db-composite-index.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/db-composite-index/",
+      "published_date": "2026-12-16",
+      "content_hash": "97eaab73ffe4e344eb413773e42028a99642e64a876f50d92cbc022c32f63bca",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
