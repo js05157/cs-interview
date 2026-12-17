@@ -1056,6 +1056,33 @@
       "published_date": "2026-12-16",
       "content_hash": "97eaab73ffe4e344eb413773e42028a99642e64a876f50d92cbc022c32f63bca",
       "render_version": 3
+    },
+    "java-hashmap": {
+      "topic_id": "java-hashmap",
+      "title_ko": "HashMap 내부 구조",
+      "category": "Java",
+      "subcategory": "Collections",
+      "target_path": "Java/Collections/java-hashmap.md",
+      "post_path": "blog/_posts/2026-12-17-java-hashmap.md",
+      "permalink": "/topics/java-hashmap/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Java/Collections/java-hashmap.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/java-hashmap/",
+      "published_date": "2026-12-17",
+      "content_hash": "612d3d2b63e2baf93342588134a649b9a357b4f16143b9512992ec9903b42c9a",
+      "assets": [
+        {
+          "source": "assets/diagrams/java-hashmap.svg",
+          "target": "blog/assets/diagrams/java-hashmap.svg",
+          "sha256": "d10101d62ce19dc05a4f659ece2786446bb47afa84a6c430c94ea9a7cfa96a38"
+        }
+      ],
+      "source_content_hash": "95fb9ce32f25e06a32f55b47dcef67e9c72954414ad745685fecb38b7ac3bddf",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -1091,7 +1118,8 @@
     "41347f4c-2c25-8171-945c-d5e969ce493a:Tree": "42f47f4c-2c25-81d1-bb98-dce98e348052",
     "41047f4c-2c25-81e7-a907-c8ad86beacf7:Index": "43147f4c-2c25-81d4-954d-ff5723a09607",
     "41147f4c-2c25-81dc-8f45-f487b5ad1761:Language": "43247f4c-2c25-81ed-a6a1-c9ae206336d1",
-    "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-Boot": "43347f4c-2c25-81c3-8bcc-eafb3fa4014c"
+    "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-Boot": "43347f4c-2c25-81c3-8bcc-eafb3fa4014c",
+    "41147f4c-2c25-81dc-8f45-f487b5ad1761:Collections": "43947f4c-2c25-81cf-9278-d09b1254db2c"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
