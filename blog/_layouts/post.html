@@ -2,4 +2,33 @@
 layout: default
 ---
 {% assign kind = page.content_type | default: 'development' %}{% if page.topic_id %}{% assign kind = 'cs' %}{% endif %}
-<article class="article{% if page.topic_id %} article-cs{% endif %}"{% if page.learning_format %} data-learning-format="{{ page.learning_format | escape }}"{% endif %}><header class="article-header">{% if kind == 'cs' %}{% assign subject = page.categories.first %}{% assign subcategory = page.tags.first %}{% assign category_url = '/cs/' | append: subject | downcase | append: '/' %}<nav class="article-subject" aria-label="학습 분야"><a href="{{ '/cs/' | relative_url }}">CS 학습</a><span aria-hidden="true">/</span><a class="article-kind" href="{{ category_url | relative_url }}">{{ site.data.categories[subject] | default: 'CS' }}</a>{% if subcategory %}<span aria-hidden="true">/</span><span>{{ subcategory }}</span>{% endif %}</nav>{% elsif kind == 'ssafy' %}<a class="article-kind" href="{{ '/study/' | relative_url }}">학습</a>{% else %}<a class="article-kind" href="{{ '/posts/' | relative_url }}?type={{ kind }}">{{ site.data.content_types[kind] | default: '개발 기록' }}</a>{% endif %}{% if page.series %}<p class="article-series">{{ page.series }} · {{ page.series_order }}/{{ page.series_total }}</p>{% endif %}<h1>{{ page.title | escape }}</h1><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time></header><details class="toc-box"><summary>이 글의 목차</summary><nav id="toc" aria-label="게시글 목차"></nav></details><div class="prose" id="post-content">{{ content }}</div><footer class="article-footer">{% if page.notion_url %}<a href="{{ page.notion_url }}">Notion에서 읽기 ↗</a>{% endif %}{% if page.github_url %}<a href="{{ page.github_url }}">GitHub 원문 ↗</a>{% endif %}{% if page.tags.size > 0 %}<span>{{ page.tags | join: ' · ' | escape }}</span>{% endif %}<a href="{{ '/posts/' | relative_url }}">모든 글 ↗</a></footer></article>
+{% assign listing_url = '/posts/' %}
+{% if kind == 'cs' %}
+  {% assign subject = page.categories.first %}{% assign subcategory = page.tags.first %}
+  {% assign listing_url = '/cs/' | append: subject | downcase | append: '/' %}
+  {% assign siblings = site.categories[subject] | where: 'content_type', 'cs' | sort: 'date' %}
+{% elsif page.series %}
+  {% assign listing_url = '/study/' %}{% assign siblings = site.posts | where: 'series', page.series | sort: 'series_order' %}
+{% else %}
+  {% assign siblings = site.posts | where: 'content_type', kind | sort: 'date' %}
+{% endif %}
+{% assign previous_post = nil %}{% assign next_post = nil %}
+{% for sibling in siblings %}{% if sibling.url == page.url %}{% unless forloop.first %}{% assign previous_index = forloop.index0 | minus: 1 %}{% assign previous_post = siblings[previous_index] %}{% endunless %}{% unless forloop.last %}{% assign next_index = forloop.index0 | plus: 1 %}{% assign next_post = siblings[next_index] %}{% endunless %}{% endif %}{% endfor %}
+<div class="reading-layout">
+<article class="article{% if page.topic_id %} article-cs{% endif %}"{% if page.learning_format %} data-learning-format="{{ page.learning_format | escape }}"{% endif %}>
+  <header class="article-header">
+    {% if kind == 'cs' %}<nav class="article-subject" aria-label="학습 분야"><a href="{{ '/cs/' | relative_url }}">CS</a><span aria-hidden="true">/</span><a href="{{ listing_url | relative_url }}">{{ site.data.categories[subject] | default: 'CS' }}</a>{% if subcategory %}<span aria-hidden="true">/</span><span>{{ subcategory }}</span>{% endif %}</nav>
+    {% else %}<a class="article-kind" href="{{ listing_url | relative_url }}">{{ site.data.content_types[kind] | default: '개발 기록' }}</a>{% endif %}
+    {% if page.series %}<p class="article-series">{{ page.series }} · {{ page.series_order }}/{{ page.series_total }}</p>{% endif %}
+    <h1>{{ page.title | escape }}</h1><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
+  </header>
+  <details class="toc-box mobile-toc" data-toc-container hidden><summary>목차</summary><nav id="toc" data-toc aria-label="게시글 목차"></nav></details>
+  <div class="prose" id="post-content">{{ content }}</div>
+  <footer class="article-footer">{% if page.notion_url %}<a href="{{ page.notion_url }}">Notion</a>{% endif %}{% if page.github_url %}<a href="{{ page.github_url }}">GitHub 원문</a>{% endif %}<a href="{{ listing_url | relative_url }}">목록으로</a></footer>
+  {% if previous_post or next_post %}<nav class="article-neighbors" aria-label="같은 분야의 이전 글과 다음 글">
+    {% if previous_post %}<a href="{{ previous_post.url | relative_url }}" rel="prev"><span>이전 글</span><strong>{{ previous_post.title | escape }}</strong></a>{% else %}<span></span>{% endif %}
+    {% if next_post %}<a href="{{ next_post.url | relative_url }}" rel="next"><span>다음 글</span><strong>{{ next_post.title | escape }}</strong></a>{% endif %}
+  </nav>{% endif %}
+</article>
+<aside class="article-aside" data-toc-container hidden><div class="article-toc"><h2>목차</h2><nav data-toc aria-label="게시글 목차"></nav></div></aside>
+</div>

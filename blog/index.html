@@ -1,10 +1,17 @@
 ---
 title: 홈
 ---
+<header class="home-intro"><h1>개발 노트</h1><p>Java·Spring 개발과 CS 학습 내용을 정리하는 블로그입니다.</p></header>
+<div class="home-layout">
 <section class="home-posts" aria-labelledby="recent-title">
-  <div class="section-heading"><h1 id="recent-title">최근 글</h1><a class="subtle-link" href="{{ '/posts/' | relative_url }}">전체 글</a></div>
-  <div class="post-list">{% for post in site.posts limit:6 %}{% include post-row.html post=post %}{% else %}<p class="empty-note">아직 글이 없습니다.</p>{% endfor %}</div>
+  <div class="section-heading"><h2 id="recent-title">최근 글</h2><a class="subtle-link" href="{{ '/posts/' | relative_url }}">전체 글 {{ site.posts.size }}편</a></div>
+  <div class="post-list">{% for post in site.posts limit:6 %}{% include post-row.html post=post heading='h3' %}{% else %}<p class="empty-note">아직 글이 없습니다.</p>{% endfor %}</div>
 </section>
+<aside class="home-browse" aria-label="주제별 글 찾기">
+  <section><h2><a href="{{ '/cs/' | relative_url }}">CS 분야</a></h2><ul>{% for category in site.data.categories %}{% assign category_key = category[0] %}{% assign category_posts = site.categories[category_key] | where: 'content_type', 'cs' %}{% if category_posts.size > 0 %}{% assign category_url = '/cs/' | append: category_key | downcase | append: '/' %}<li><a href="{{ category_url | relative_url }}"><span>{{ category[1] }}</span><span>{{ category_posts.size }}</span></a></li>{% endif %}{% endfor %}</ul></section>
+  {% assign learning_posts = site.posts | where: 'content_type', 'ssafy' %}{% if learning_posts.size > 0 %}<section class="home-study"><h2>학습</h2><a href="{{ '/study/' | relative_url }}">Java 웹 기초 <span>{{ learning_posts.size }}편</span></a><p>Servlet · JSP · EL/JSTL · 쿠키·세션</p></section>{% endif %}
+</aside>
+</div>
 <section class="activity-section home-activity" aria-labelledby="activity-title"><div class="section-heading"><h2 id="activity-title">GitHub</h2><a class="subtle-link" href="https://github.com/js05157">프로필</a></div>
 {% assign activity = site.data.activity %}{% if activity.source == 'github-public-profile' and activity.days.size > 0 %}
 <div class="activity-scroll" aria-label="{{ activity.year }}년 GitHub 기여 달력"><div class="heatmap" id="activity-calendar" role="group" aria-label="날짜별 공개 프로필 기여. 방향키로 날짜 이동">

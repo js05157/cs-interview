@@ -2,7 +2,8 @@
 title: 글
 permalink: /posts/
 ---
-<header class="page-heading"><h1>글</h1></header>
+<header class="page-heading"><h1>전체 글</h1><p>최신순으로 모았습니다. CS 분야별 글은 <a href="{{ '/cs/' | relative_url }}">CS 목록</a>에서 볼 수 있습니다.</p></header>
 <div class="archive-tools"><div class="post-filters" role="group" aria-label="글 종류"><button type="button" class="filter-button" data-filter="all" aria-pressed="true">전체</button>{% for type in site.data.content_types %}{% assign matching_posts = site.posts | where: 'content_type', type[0] %}{% if matching_posts.size > 0 %}<button type="button" class="filter-button" data-filter="{{ type[0] }}" aria-pressed="false">{{ type[1] }}</button>{% endif %}{% endfor %}</div></div>
 <aside id="cs-browse" class="cs-browse" hidden><a href="{{ '/cs/' | relative_url }}">CS 분야 선택</a></aside>
-<div class="post-list" id="all-posts">{% for post in site.posts %}{% include post-row.html post=post %}{% endfor %}</div><p id="filter-empty" class="empty-note" hidden>이 종류의 글은 아직 없습니다.</p>
+<div class="post-list" id="all-posts" data-paged-list data-page-size="10" role="region" aria-label="글 목록">{% for post in site.posts %}{% include post-row.html post=post %}{% endfor %}</div><p id="filter-empty" class="empty-note" hidden>이 종류의 글은 아직 없습니다.</p>
+{% include pagination.html for='all-posts' %}
