@@ -1,5 +1,6 @@
 import copy
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -81,8 +82,10 @@ class CommitIdentityTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             def local(*args):
-                return subprocess.run(["git", "-C", str(root), *args], check=True,
-                                      capture_output=True, text=True, encoding="utf-8").stdout.strip()
+                result = subprocess.run(["git", "-C", str(root), *args],
+                                        capture_output=True, text=True, encoding="utf-8", env=os.environ.copy())
+                self.assertEqual(result.returncode, 0, result.stderr)
+                return result.stdout.strip()
             local("init", "-b", "master")
             local("remote", "add", "origin", "https://github.com/example/test")
             core.write_json(root / "config/publisher.json", dict(branch="master", public_repository="example/test",
@@ -90,6 +93,7 @@ class CommitIdentityTests(unittest.TestCase):
             core.write_json(root / ".publisher/state.json", dict(schema_version=1, topics={}, notion_hierarchy={}, notion_uncertain={}))
             (root / "README.md").write_text("# Public test fixture\n", encoding="utf-8")
             core.write_json(root / "blog/_data/publisher.json", {})
+            core.write_json(root / "blog/_data/activity.json", {"source":"github-public-profile","total":2})
             real_git = cli.git
             def no_push(path, *args):
                 if args[0] == "push":
@@ -99,6 +103,7 @@ class CommitIdentityTests(unittest.TestCase):
                 cli.commit(root, "test: actual commit identity")
             self.assertEqual(local("log", "-1", "--format=%an|%ae|%cn|%ce"),
                              "Test Owner|owner@example.test|Test Owner|owner@example.test")
+            self.assertIn("blog/_data/activity.json", local("show", "--pretty=format:", "--name-only", "HEAD").splitlines())
 
     def test_missing_or_unsafe_identity_fails_before_git_mutation(self):
         for identity in ([], {}, {"name": "Owner", "email": "invalid"}, {"name": "Owner\nInjected", "email": "owner@example.test"}, {"name":"Owner", "email":"ow\x00ner@example.test"}):

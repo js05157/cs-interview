@@ -14,7 +14,7 @@ from .core import (PublisherError, digest, load_catalog, load_state, lock, prepa
 
 
 def git(root, *args):
-    completed = subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True)
+    completed = subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True, env=os.environ.copy())
     if completed.returncode:
         # Git errors may contain credential helpers' private data. Keep diagnostics categorical.
         raise PublisherError("git-operation-failed:" + args[0])
@@ -51,6 +51,8 @@ def commit(root, message):
     files = [".publisher/state.json", "README.md", "blog/_data/publisher.json"]
     if (root / ".publisher/site.json").exists():
         files.append(".publisher/site.json")
+    if (root / "blog/_data/activity.json").exists():
+        files.append("blog/_data/activity.json")
     for t in state["topics"].values():
         from .assets import verify_assets
         verify_assets(root,t)
@@ -199,14 +201,32 @@ def main(argv=None):
                             raise preflight_error
                         print("notion-preflight: " + json.dumps(checked, ensure_ascii=True), flush=True)
                 result = prepare(root, args.private, dry_run=False)
-                if args.commit and (result["topic_id"] or result["action"] == "site-update"):
+                activity_changed = False
+                if args.commit:
+                    from .activity import refresh
+                    # Select first: a changing calendar must not turn every daily
+                    # CS publication into a site-only update.
+                    result["activity"] = refresh(root)
+                    activity_changed = result["activity"] == "updated"
+                    if result["activity"] == "unavailable":
+                        print("activity-unavailable: previous snapshot preserved", file=sys.stderr)
+                    if activity_changed and (root / ".publisher/site.json").exists():
+                        from .maintenance import site_digest
+                        site = read_json(root / ".publisher/site.json")
+                        site["pending_digest"] = site_digest(root)
+                        write_json(root / ".publisher/site.json", site)
+                if args.commit and (result["topic_id"] or result["action"] == "site-update" or activity_changed):
                     state = load_state(root)
-                    commit(root, "docs: add daily CS topic - " + state["topics"][result["topic_id"]]["title_ko"]
-                           if result["action"] == "new" else "chore: reconcile CS publication")
+                    message = "chore: reconcile CS publication"
+                    if result["action"] == "new":
+                        message = "docs: add daily CS topic - " + state["topics"][result["topic_id"]]["title_ko"]
+                    elif activity_changed and not result["topic_id"]:
+                        message = "chore: update GitHub activity"
+                    commit(root, message)
                 state = load_state(root)
                 result["needs_notion"] = any(t["notion_status"] != "complete" and t.get("publication_status") != "withdrawn" for t in state["topics"].values())
                 from .maintenance import site_pending
-                result["needs_blog"] = site_pending(root) or any(t["blog_status"] != "complete" and t.get("publication_status") != "withdrawn" for t in state["topics"].values())
+                result["needs_blog"] = activity_changed or site_pending(root) or any(t["blog_status"] != "complete" and t.get("publication_status") != "withdrawn" for t in state["topics"].values())
                 if os.environ.get("GITHUB_OUTPUT"):
                     with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
                         for key in ("action", "needs_notion", "needs_blog"):

@@ -55,6 +55,28 @@ def snapshot(user,year,*,html=None,today=None):
             'weeks':weeks,'days':days,
             'description':'GitHub 공개 프로필에 표시된 기여 수입니다. 커밋 수나 블로그 게시 수와 같지 않습니다.'}
 
+def refresh(root, *, today=None):
+    """Refresh after topic selection; an outage preserves the last snapshot."""
+    from .core import read_json, write_json
+    root = Path(root)
+    today = today or datetime.now(timezone(timedelta(hours=9))).date()
+    user = read_json(root / 'config/publisher.json')['public_repository'].split('/')[0]
+    path = root / 'blog/_data/activity.json'
+    try:
+        previous = read_json(path)
+    except (OSError, ValueError):
+        previous = {}
+    try:
+        current = snapshot(user, today.year, today=today)
+    except (OSError, ValueError, UnicodeError):
+        return 'unavailable'
+    # Identical counts must not create timestamp-only commits on repeated runs.
+    if isinstance(previous, dict) and {k:v for k,v in previous.items() if k != 'fetched_at'} == {k:v for k,v in current.items() if k != 'fetched_at'}:
+        return 'unchanged'
+    write_json(path, current)
+    return 'updated'
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--user',default='js05157')
     parser.add_argument('--year',type=int,default=datetime.now(timezone(timedelta(hours=9))).year)
