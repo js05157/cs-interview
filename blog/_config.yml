@@ -1,4 +1,4 @@
-title: js05157 · 개발 기록
+title: Sumin Yeom
 description: Java, Spring과 CS 학습 정리.
 lang: ko-KR
 timezone: Asia/Seoul
@@ -30,5 +30,5 @@ defaults:
     type: posts
   values:
     layout: post
-    author: js05157
+    author: Sumin Yeom
     content_type: development
