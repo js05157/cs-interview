@@ -1110,6 +1110,25 @@
       ],
       "source_content_hash": "b1d003e278dfe4726ae5f616c7c630753724daf815e84fb76fa70f0866d082b0",
       "render_version": 3
+    },
+    "net-http-semantics": {
+      "topic_id": "net-http-semantics",
+      "title_ko": "HTTP 메서드와 상태 코드",
+      "category": "Network",
+      "subcategory": "HTTP",
+      "target_path": "Network/HTTP/net-http-semantics.md",
+      "post_path": "blog/_posts/2026-12-19-net-http-semantics.md",
+      "permalink": "/topics/net-http-semantics/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Network/HTTP/net-http-semantics.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/net-http-semantics/",
+      "published_date": "2026-12-19",
+      "content_hash": "6e89790749c2dbf7dc93e1db3017421f62030562ab4784bab56a0ca24acce02a",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -1146,7 +1165,8 @@
     "41047f4c-2c25-81e7-a907-c8ad86beacf7:Index": "43147f4c-2c25-81d4-954d-ff5723a09607",
     "41147f4c-2c25-81dc-8f45-f487b5ad1761:Language": "43247f4c-2c25-81ed-a6a1-c9ae206336d1",
     "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-Boot": "43347f4c-2c25-81c3-8bcc-eafb3fa4014c",
-    "41147f4c-2c25-81dc-8f45-f487b5ad1761:Collections": "43947f4c-2c25-81cf-9278-d09b1254db2c"
+    "41147f4c-2c25-81dc-8f45-f487b5ad1761:Collections": "43947f4c-2c25-81cf-9278-d09b1254db2c",
+    "40f47f4c-2c25-8112-8379-f985632d3d22:HTTP": "43b47f4c-2c25-8132-9a27-ef398bff792e"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
