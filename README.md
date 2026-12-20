@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 49개
+## CS 학습 기록 · 50개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-20 · [실행 계획과 조인 전략](Database/Query/db-execution-plan.md)
 - 2026-12-19 · [HTTP 메서드와 상태 코드](Network/HTTP/net-http-semantics.md)
 - 2026-12-18 · [힙과 우선순위 큐](Data-Structure/Tree/ds-heap.md)
 - 2026-12-17 · [HashMap 내부 구조](Java/Collections/java-hashmap.md)
 - 2026-12-16 · [복합 인덱스와 커버링 인덱스](Database/Index/db-composite-index.md)
-- 2026-12-15 · [UDP와 전송 계층 선택](Network/TCP-IP/net-udp.md)
 
 ### 운영체제 · 10개
 
@@ -39,8 +39,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [DNS 조회와 캐싱](Network/DNS/net-dns.md)
 - [TCP/IP 계층과 패킷 전달](Network/TCP-IP/net-tcp-ip.md)
 
-### 데이터베이스 · 6개
+### 데이터베이스 · 7개
 
+- [실행 계획과 조인 전략](Database/Query/db-execution-plan.md)
 - [복합 인덱스와 커버링 인덱스](Database/Index/db-composite-index.md)
 - [B-Tree 인덱스](Database/Index/db-btree-index.md)
 - [DB 락과 동시성 제어](Database/Transaction/db-locking.md)
