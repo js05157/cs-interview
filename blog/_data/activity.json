@@ -3,11 +3,11 @@
   "user": "js05157",
   "year": 2026,
   "from": "2026-01-01",
-  "through": "2026-12-20",
-  "fetched_at": "2026-12-20T06:52:10.887512+00:00",
-  "source_url": "https://github.com/users/js05157/contributions?from=2026-01-01&to=2026-12-20",
+  "through": "2026-12-21",
+  "fetched_at": "2026-12-21T07:38:30.423509+00:00",
+  "source_url": "https://github.com/users/js05157/contributions?from=2026-01-01&to=2026-12-21",
   "profile_url": "https://github.com/js05157",
-  "total": 315,
+  "total": 323,
   "weeks": [
     [
       null,
@@ -1883,8 +1883,13 @@
     [
       {
         "date": "2026-12-20",
-        "count": 11,
+        "count": 14,
         "level": 2
+      },
+      {
+        "date": "2026-12-21",
+        "count": 5,
+        "level": 1
       }
     ]
   ],
@@ -3656,8 +3661,13 @@
     },
     {
       "date": "2026-12-20",
-      "count": 11,
+      "count": 14,
       "level": 2
+    },
+    {
+      "date": "2026-12-21",
+      "count": 5,
+      "level": 1
     }
   ],
   "description": "GitHub 공개 프로필에 표시된 기여 수입니다. 커밋 수나 블로그 게시 수와 같지 않습니다."
