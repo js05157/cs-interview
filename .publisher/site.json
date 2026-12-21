@@ -1,5 +1,5 @@
 {
   "schema_version": 1,
-  "deployed_digest": "f1803ea3d7bf2f648a93123e3522b0a31117ea844c1af9746d2df756979effe5",
-  "pending_digest": "b571848bd7024d295601d3f8bc5688b115e7311df768eedf02dc19bdbebce71e"
+  "deployed_digest": "b571848bd7024d295601d3f8bc5688b115e7311df768eedf02dc19bdbebce71e",
+  "pending_digest": null
 }
