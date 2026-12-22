@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 51개
+## CS 학습 기록 · 52개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-22 · [DispatcherServlet 요청 흐름](Spring/Spring-MVC/spring-mvc.md)
 - 2026-12-21 · [컬렉션과 제네릭](Java/Collections/java-collections.md)
 - 2026-12-20 · [실행 계획과 조인 전략](Database/Query/db-execution-plan.md)
 - 2026-12-19 · [HTTP 메서드와 상태 코드](Network/HTTP/net-http-semantics.md)
 - 2026-12-18 · [힙과 우선순위 큐](Data-Structure/Tree/ds-heap.md)
-- 2026-12-17 · [HashMap 내부 구조](Java/Collections/java-hashmap.md)
 
 ### 운영체제 · 10개
 
@@ -59,8 +59,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [클래스 로딩과 초기화](Java/JVM/java-class-loading.md)
 - [JVM 메모리 구조](Java/JVM/java-jvm-memory.md)
 
-### Spring / JPA · 5개
+### Spring / JPA · 6개
 
+- [DispatcherServlet 요청 흐름](Spring/Spring-MVC/spring-mvc.md)
 - [Spring Boot 자동 설정](Spring/Spring-Boot/spring-boot-autoconfig.md)
 - [선언적 트랜잭션과 전파](Spring/Spring-Core/spring-transactions.md)
 - [AOP와 프록시](Spring/Spring-Core/spring-aop.md)

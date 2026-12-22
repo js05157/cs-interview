@@ -1167,6 +1167,33 @@
       "published_date": "2026-12-21",
       "content_hash": "1f25f14b2751dd099bdf634040527c7e8f761a458bbabeea07c836a8c74089d5",
       "render_version": 3
+    },
+    "spring-mvc": {
+      "topic_id": "spring-mvc",
+      "title_ko": "DispatcherServlet 요청 흐름",
+      "category": "Spring",
+      "subcategory": "Spring-MVC",
+      "target_path": "Spring/Spring-MVC/spring-mvc.md",
+      "post_path": "blog/_posts/2026-12-22-spring-mvc.md",
+      "permalink": "/topics/spring-mvc/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Spring/Spring-MVC/spring-mvc.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/spring-mvc/",
+      "published_date": "2026-12-22",
+      "content_hash": "483b15c5d622b1dd6879f8228cabebaa7c1d8932025c8277777e488a97003ddd",
+      "assets": [
+        {
+          "source": "assets/diagrams/spring-mvc.svg",
+          "target": "blog/assets/diagrams/spring-mvc.svg",
+          "sha256": "0ecb5843b729791473a79c32c1e2a8f5cd5de85175f95b993fffd1081629760e"
+        }
+      ],
+      "source_content_hash": "25bf97bc80dfed3b097609e3cc6e796ecd6f8976868ef603b3c7356860ca8690",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -1205,7 +1232,8 @@
     "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-Boot": "43347f4c-2c25-81c3-8bcc-eafb3fa4014c",
     "41147f4c-2c25-81dc-8f45-f487b5ad1761:Collections": "43947f4c-2c25-81cf-9278-d09b1254db2c",
     "40f47f4c-2c25-8112-8379-f985632d3d22:HTTP": "43b47f4c-2c25-8132-9a27-ef398bff792e",
-    "41047f4c-2c25-81e7-a907-c8ad86beacf7:Query": "43c47f4c-2c25-81ef-b2c2-c500626a1778"
+    "41047f4c-2c25-81e7-a907-c8ad86beacf7:Query": "43c47f4c-2c25-81ef-b2c2-c500626a1778",
+    "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-MVC": "43e47f4c-2c25-8131-abc2-f67188487a5c"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
