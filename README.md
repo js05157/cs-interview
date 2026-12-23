@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 52개
+## CS 학습 기록 · 53개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-23 · [그래프 표현](Data-Structure/Graph/ds-graph.md)
 - 2026-12-22 · [DispatcherServlet 요청 흐름](Spring/Spring-MVC/spring-mvc.md)
 - 2026-12-21 · [컬렉션과 제네릭](Java/Collections/java-collections.md)
 - 2026-12-20 · [실행 계획과 조인 전략](Database/Query/db-execution-plan.md)
 - 2026-12-19 · [HTTP 메서드와 상태 코드](Network/HTTP/net-http-semantics.md)
-- 2026-12-18 · [힙과 우선순위 큐](Data-Structure/Tree/ds-heap.md)
 
 ### 운영체제 · 10개
 
@@ -68,8 +68,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [Bean 스코프와 생명주기](Spring/Spring-Core/spring-bean-lifecycle.md)
 - [IoC와 의존성 주입](Spring/Spring-Core/spring-ioc-di.md)
 
-### 자료구조 · 6개
+### 자료구조 · 7개
 
+- [그래프 표현](Data-Structure/Graph/ds-graph.md)
 - [힙과 우선순위 큐](Data-Structure/Tree/ds-heap.md)
 - [균형 이진 탐색 트리](Data-Structure/Tree/ds-balanced-tree.md)
 - [트리와 이진 탐색 트리](Data-Structure/Tree/ds-tree.md)

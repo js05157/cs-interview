@@ -1194,6 +1194,25 @@
       ],
       "source_content_hash": "25bf97bc80dfed3b097609e3cc6e796ecd6f8976868ef603b3c7356860ca8690",
       "render_version": 3
+    },
+    "ds-graph": {
+      "topic_id": "ds-graph",
+      "title_ko": "그래프 표현",
+      "category": "Data-Structure",
+      "subcategory": "Graph",
+      "target_path": "Data-Structure/Graph/ds-graph.md",
+      "post_path": "blog/_posts/2026-12-23-ds-graph.md",
+      "permalink": "/topics/ds-graph/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Data-Structure/Graph/ds-graph.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/ds-graph/",
+      "published_date": "2026-12-23",
+      "content_hash": "147583997363a22212773a860e1e64263a3f505a8ec93e78fc82b7b638ef116d",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -1233,7 +1252,8 @@
     "41147f4c-2c25-81dc-8f45-f487b5ad1761:Collections": "43947f4c-2c25-81cf-9278-d09b1254db2c",
     "40f47f4c-2c25-8112-8379-f985632d3d22:HTTP": "43b47f4c-2c25-8132-9a27-ef398bff792e",
     "41047f4c-2c25-81e7-a907-c8ad86beacf7:Query": "43c47f4c-2c25-81ef-b2c2-c500626a1778",
-    "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-MVC": "43e47f4c-2c25-8131-abc2-f67188487a5c"
+    "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-MVC": "43e47f4c-2c25-8131-abc2-f67188487a5c",
+    "41347f4c-2c25-8171-945c-d5e969ce493a:Graph": "43f47f4c-2c25-81d8-b346-e263747af1af"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
