@@ -1232,6 +1232,25 @@
       "published_date": "2026-12-24",
       "content_hash": "7f1bb2d3658d7a83f1f94c21802b760c941ec189703b145c3c1dd56d553bc129",
       "render_version": 3
+    },
+    "arch-rest": {
+      "topic_id": "arch-rest",
+      "title_ko": "REST API 자원 설계",
+      "category": "Software-Architecture",
+      "subcategory": "API",
+      "target_path": "Software-Architecture/API/arch-rest.md",
+      "post_path": "blog/_posts/2026-12-25-arch-rest.md",
+      "permalink": "/topics/arch-rest/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Software-Architecture/API/arch-rest.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/arch-rest/",
+      "published_date": "2026-12-25",
+      "content_hash": "ee5f1f4f98f79ad3fd3dd7167996905132c0cc5d10257c6fc608ab3d414f7425",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -1273,7 +1292,9 @@
     "41047f4c-2c25-81e7-a907-c8ad86beacf7:Query": "43c47f4c-2c25-81ef-b2c2-c500626a1778",
     "41247f4c-2c25-81ec-a059-cf1af3d91653:Spring-MVC": "43e47f4c-2c25-8131-abc2-f67188487a5c",
     "41347f4c-2c25-8171-945c-d5e969ce493a:Graph": "43f47f4c-2c25-81d8-b346-e263747af1af",
-    "41447f4c-2c25-8116-ad3e-ca5e8b799ec5:Graph": "44047f4c-2c25-81df-b8bd-e55b8c86267d"
+    "41447f4c-2c25-8116-ad3e-ca5e8b799ec5:Graph": "44047f4c-2c25-81df-b8bd-e55b8c86267d",
+    "40547f4c-2c25-8012-9548-c463380659f7:소프트웨어 아키텍처": "44147f4c-2c25-8185-b765-f030d440a66b",
+    "44147f4c-2c25-8185-b765-f030d440a66b:API": "44147f4c-2c25-81ce-a76d-f0bb0bac38ab"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
