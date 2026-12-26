@@ -1251,6 +1251,25 @@
       "published_date": "2026-12-25",
       "content_hash": "ee5f1f4f98f79ad3fd3dd7167996905132c0cc5d10257c6fc608ab3d414f7425",
       "render_version": 3
+    },
+    "net-tls": {
+      "topic_id": "net-tls",
+      "title_ko": "HTTPS와 TLS 인증",
+      "category": "Network",
+      "subcategory": "HTTP",
+      "target_path": "Network/HTTP/net-tls.md",
+      "post_path": "blog/_posts/2026-12-26-net-tls.md",
+      "permalink": "/topics/net-tls/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Network/HTTP/net-tls.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/net-tls/",
+      "published_date": "2026-12-26",
+      "content_hash": "913552994b49101d80e0f1e8ec4a0d425a6de63f24cd0086aaf8d56e258ddc8c",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {

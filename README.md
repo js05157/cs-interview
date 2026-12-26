@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 55개
+## CS 학습 기록 · 56개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-26 · [HTTPS와 TLS 인증](Network/HTTP/net-tls.md)
 - 2026-12-25 · [REST API 자원 설계](Software-Architecture/API/arch-rest.md)
 - 2026-12-24 · [DFS와 BFS](Algorithm/Graph/algo-dfs-bfs.md)
 - 2026-12-23 · [그래프 표현](Data-Structure/Graph/ds-graph.md)
 - 2026-12-22 · [DispatcherServlet 요청 흐름](Spring/Spring-MVC/spring-mvc.md)
-- 2026-12-21 · [컬렉션과 제네릭](Java/Collections/java-collections.md)
 
 ### 운영체제 · 10개
 
@@ -29,8 +29,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [컨텍스트 스위칭](Operating-System/Process/os-context-switch.md)
 - [프로세스와 스레드](Operating-System/Process/os-process-thread.md)
 
-### 네트워크 · 7개
+### 네트워크 · 8개
 
+- [HTTPS와 TLS 인증](Network/HTTP/net-tls.md)
 - [HTTP 메서드와 상태 코드](Network/HTTP/net-http-semantics.md)
 - [UDP와 전송 계층 선택](Network/TCP-IP/net-udp.md)
 - [TCP 혼잡 제어](Network/TCP-IP/net-congestion.md)
