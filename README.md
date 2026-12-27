@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 56개
+## CS 학습 기록 · 57개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-27 · [정규화와 비정규화](Database/Modeling/db-normalization.md)
 - 2026-12-26 · [HTTPS와 TLS 인증](Network/HTTP/net-tls.md)
 - 2026-12-25 · [REST API 자원 설계](Software-Architecture/API/arch-rest.md)
 - 2026-12-24 · [DFS와 BFS](Algorithm/Graph/algo-dfs-bfs.md)
 - 2026-12-23 · [그래프 표현](Data-Structure/Graph/ds-graph.md)
-- 2026-12-22 · [DispatcherServlet 요청 흐름](Spring/Spring-MVC/spring-mvc.md)
 
 ### 운영체제 · 10개
 
@@ -40,8 +40,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [DNS 조회와 캐싱](Network/DNS/net-dns.md)
 - [TCP/IP 계층과 패킷 전달](Network/TCP-IP/net-tcp-ip.md)
 
-### 데이터베이스 · 7개
+### 데이터베이스 · 8개
 
+- [정규화와 비정규화](Database/Modeling/db-normalization.md)
 - [실행 계획과 조인 전략](Database/Query/db-execution-plan.md)
 - [복합 인덱스와 커버링 인덱스](Database/Index/db-composite-index.md)
 - [B-Tree 인덱스](Database/Index/db-btree-index.md)

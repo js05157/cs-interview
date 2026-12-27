@@ -1270,6 +1270,25 @@
       "published_date": "2026-12-26",
       "content_hash": "913552994b49101d80e0f1e8ec4a0d425a6de63f24cd0086aaf8d56e258ddc8c",
       "render_version": 3
+    },
+    "db-normalization": {
+      "topic_id": "db-normalization",
+      "title_ko": "정규화와 비정규화",
+      "category": "Database",
+      "subcategory": "Modeling",
+      "target_path": "Database/Modeling/db-normalization.md",
+      "post_path": "blog/_posts/2026-12-27-db-normalization.md",
+      "permalink": "/topics/db-normalization/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Database/Modeling/db-normalization.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/db-normalization/",
+      "published_date": "2026-12-27",
+      "content_hash": "456b9aea1c7aa1eeae3df78e231cbd7e00411618e3c5deffcac3de0c8f77a81e",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
@@ -1313,7 +1332,8 @@
     "41347f4c-2c25-8171-945c-d5e969ce493a:Graph": "43f47f4c-2c25-81d8-b346-e263747af1af",
     "41447f4c-2c25-8116-ad3e-ca5e8b799ec5:Graph": "44047f4c-2c25-81df-b8bd-e55b8c86267d",
     "40547f4c-2c25-8012-9548-c463380659f7:소프트웨어 아키텍처": "44147f4c-2c25-8185-b765-f030d440a66b",
-    "44147f4c-2c25-8185-b765-f030d440a66b:API": "44147f4c-2c25-81ce-a76d-f0bb0bac38ab"
+    "44147f4c-2c25-8185-b765-f030d440a66b:API": "44147f4c-2c25-81ce-a76d-f0bb0bac38ab",
+    "41047f4c-2c25-81e7-a907-c8ad86beacf7:Modeling": "44347f4c-2c25-81c5-a885-eb2d396bf158"
   },
   "notion_uncertain": {},
   "notion_parent_url": "https://www.notion.so/40547f4c2c2580129548c463380659f7"
