@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 57개
+## CS 학습 기록 · 58개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-28 · [예외 처리와 자원 관리](Java/Language/java-exceptions.md)
 - 2026-12-27 · [정규화와 비정규화](Database/Modeling/db-normalization.md)
 - 2026-12-26 · [HTTPS와 TLS 인증](Network/HTTP/net-tls.md)
 - 2026-12-25 · [REST API 자원 설계](Software-Architecture/API/arch-rest.md)
 - 2026-12-24 · [DFS와 BFS](Algorithm/Graph/algo-dfs-bfs.md)
-- 2026-12-23 · [그래프 표현](Data-Structure/Graph/ds-graph.md)
 
 ### 운영체제 · 10개
 
@@ -51,8 +51,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [트랜잭션 격리 수준](Database/Transaction/db-isolation.md)
 - [트랜잭션과 ACID](Database/Transaction/db-acid.md)
 
-### Java · 7개
+### Java · 8개
 
+- [예외 처리와 자원 관리](Java/Language/java-exceptions.md)
 - [컬렉션과 제네릭](Java/Collections/java-collections.md)
 - [HashMap 내부 구조](Java/Collections/java-hashmap.md)
 - [equals와 hashCode 계약](Java/Language/java-equals-hashcode.md)
