@@ -1308,6 +1308,25 @@
       "published_date": "2026-12-28",
       "content_hash": "75a5ee3a9544265b64bb5a3d540cca5eaecba66e433769577c0b4d42bce7db99",
       "render_version": 3
+    },
+    "spring-validation": {
+      "topic_id": "spring-validation",
+      "title_ko": "요청 검증과 예외 응답",
+      "category": "Spring",
+      "subcategory": "Spring-MVC",
+      "target_path": "Spring/Spring-MVC/spring-validation.md",
+      "post_path": "blog/_posts/2026-12-29-spring-validation.md",
+      "permalink": "/topics/spring-validation/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Spring/Spring-MVC/spring-validation.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/spring-validation/",
+      "published_date": "2026-12-29",
+      "content_hash": "fedff770ada89050d982c0d56e6ac9fe9203b24ebf17712b9673f099493eb955",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
