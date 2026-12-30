@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 59개
+## CS 학습 기록 · 60개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-30 · [트라이와 접두사 탐색](Data-Structure/Tree/ds-trie.md)
 - 2026-12-29 · [요청 검증과 예외 응답](Spring/Spring-MVC/spring-validation.md)
 - 2026-12-28 · [예외 처리와 자원 관리](Java/Language/java-exceptions.md)
 - 2026-12-27 · [정규화와 비정규화](Database/Modeling/db-normalization.md)
 - 2026-12-26 · [HTTPS와 TLS 인증](Network/HTTP/net-tls.md)
-- 2026-12-25 · [REST API 자원 설계](Software-Architecture/API/arch-rest.md)
 
 ### 운영체제 · 10개
 
@@ -72,8 +72,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [Bean 스코프와 생명주기](Spring/Spring-Core/spring-bean-lifecycle.md)
 - [IoC와 의존성 주입](Spring/Spring-Core/spring-ioc-di.md)
 
-### 자료구조 · 7개
+### 자료구조 · 8개
 
+- [트라이와 접두사 탐색](Data-Structure/Tree/ds-trie.md)
 - [그래프 표현](Data-Structure/Graph/ds-graph.md)
 - [힙과 우선순위 큐](Data-Structure/Tree/ds-heap.md)
 - [균형 이진 탐색 트리](Data-Structure/Tree/ds-balanced-tree.md)

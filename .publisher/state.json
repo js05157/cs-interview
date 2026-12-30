@@ -1327,6 +1327,25 @@
       "published_date": "2026-12-29",
       "content_hash": "fedff770ada89050d982c0d56e6ac9fe9203b24ebf17712b9673f099493eb955",
       "render_version": 3
+    },
+    "ds-trie": {
+      "topic_id": "ds-trie",
+      "title_ko": "트라이와 접두사 탐색",
+      "category": "Data-Structure",
+      "subcategory": "Tree",
+      "target_path": "Data-Structure/Tree/ds-trie.md",
+      "post_path": "blog/_posts/2026-12-30-ds-trie.md",
+      "permalink": "/topics/ds-trie/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Data-Structure/Tree/ds-trie.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/ds-trie/",
+      "published_date": "2026-12-30",
+      "content_hash": "ac6c6c74d7b134d2d4d8c659f22579cba5bdd0caea9f51f654f44dcc0cd0d9b5",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {
