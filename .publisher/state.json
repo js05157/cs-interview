@@ -1346,6 +1346,33 @@
       "published_date": "2026-12-30",
       "content_hash": "ac6c6c74d7b134d2d4d8c659f22579cba5bdd0caea9f51f654f44dcc0cd0d9b5",
       "render_version": 3
+    },
+    "algo-shortest-path": {
+      "topic_id": "algo-shortest-path",
+      "title_ko": "최단 경로와 다익스트라",
+      "category": "Algorithm",
+      "subcategory": "Graph",
+      "target_path": "Algorithm/Graph/algo-shortest-path.md",
+      "post_path": "blog/_posts/2026-12-31-algo-shortest-path.md",
+      "permalink": "/topics/algo-shortest-path/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Algorithm/Graph/algo-shortest-path.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/algo-shortest-path/",
+      "published_date": "2026-12-31",
+      "content_hash": "0256b400741e21aa3eeebf997ea3773b8a1384fe951f389e5302794f627d02bd",
+      "assets": [
+        {
+          "source": "assets/diagrams/algo-shortest-path.svg",
+          "target": "blog/assets/diagrams/algo-shortest-path.svg",
+          "sha256": "436d53377920eafa23622bf28b9c99c46e5f074bcb8e63566e5bb5fd86c60b63"
+        }
+      ],
+      "source_content_hash": "15a6eac1a421561efde393ce3410c69710b21ea4dbfb258d982289c5ada102d4",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {

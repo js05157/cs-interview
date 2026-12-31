@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 60개
+## CS 학습 기록 · 61개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2026-12-31 · [최단 경로와 다익스트라](Algorithm/Graph/algo-shortest-path.md)
 - 2026-12-30 · [트라이와 접두사 탐색](Data-Structure/Tree/ds-trie.md)
 - 2026-12-29 · [요청 검증과 예외 응답](Spring/Spring-MVC/spring-validation.md)
 - 2026-12-28 · [예외 처리와 자원 관리](Java/Language/java-exceptions.md)
 - 2026-12-27 · [정규화와 비정규화](Database/Modeling/db-normalization.md)
-- 2026-12-26 · [HTTPS와 TLS 인증](Network/HTTP/net-tls.md)
 
 ### 운영체제 · 10개
 
@@ -83,8 +83,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [스택과 큐](Data-Structure/Linear/ds-stack-queue.md)
 - [배열과 연결 리스트](Data-Structure/Linear/ds-array-list.md)
 
-### 알고리즘 · 4개
+### 알고리즘 · 5개
 
+- [최단 경로와 다익스트라](Algorithm/Graph/algo-shortest-path.md)
 - [DFS와 BFS](Algorithm/Graph/algo-dfs-bfs.md)
 - [정렬과 안정성](Algorithm/Sort/algo-sorting.md)
 - [이진 탐색과 경계 조건](Algorithm/Search/algo-binary-search.md)
