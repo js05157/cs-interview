@@ -1373,6 +1373,25 @@
       ],
       "source_content_hash": "15a6eac1a421561efde393ce3410c69710b21ea4dbfb258d982289c5ada102d4",
       "render_version": 3
+    },
+    "arch-idempotency": {
+      "topic_id": "arch-idempotency",
+      "title_ko": "멱등성과 중복 요청 처리",
+      "category": "Software-Architecture",
+      "subcategory": "API",
+      "target_path": "Software-Architecture/API/arch-idempotency.md",
+      "post_path": "blog/_posts/2027-01-01-arch-idempotency.md",
+      "permalink": "/topics/arch-idempotency/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Software-Architecture/API/arch-idempotency.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/arch-idempotency/",
+      "published_date": "2027-01-01",
+      "content_hash": "758911f099ea65c03f6ba2a52e38547fdc772412d433aed7155ea22061b90669",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {

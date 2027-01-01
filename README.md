@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 61개
+## CS 학습 기록 · 62개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2027-01-01 · [멱등성과 중복 요청 처리](Software-Architecture/API/arch-idempotency.md)
 - 2026-12-31 · [최단 경로와 다익스트라](Algorithm/Graph/algo-shortest-path.md)
 - 2026-12-30 · [트라이와 접두사 탐색](Data-Structure/Tree/ds-trie.md)
 - 2026-12-29 · [요청 검증과 예외 응답](Spring/Spring-MVC/spring-validation.md)
 - 2026-12-28 · [예외 처리와 자원 관리](Java/Language/java-exceptions.md)
-- 2026-12-27 · [정규화와 비정규화](Database/Modeling/db-normalization.md)
 
 ### 운영체제 · 10개
 
@@ -91,8 +91,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [이진 탐색과 경계 조건](Algorithm/Search/algo-binary-search.md)
 - [시간 및 공간 복잡도](Algorithm/Analysis/algo-complexity.md)
 
-### 소프트웨어 아키텍처 · 1개
+### 소프트웨어 아키텍처 · 2개
 
+- [멱등성과 중복 요청 처리](Software-Architecture/API/arch-idempotency.md)
 - [REST API 자원 설계](Software-Architecture/API/arch-rest.md)
 
 ### DevOps · 3개
