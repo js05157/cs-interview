@@ -1392,6 +1392,33 @@
       "published_date": "2027-01-01",
       "content_hash": "758911f099ea65c03f6ba2a52e38547fdc772412d433aed7155ea22061b90669",
       "render_version": 3
+    },
+    "data-kafka-delivery": {
+      "topic_id": "data-kafka-delivery",
+      "title_ko": "Kafka 전달 의미와 중복 처리",
+      "category": "Data-Engineering",
+      "subcategory": "Kafka",
+      "target_path": "Data-Engineering/Kafka/data-kafka-delivery.md",
+      "post_path": "blog/_posts/2027-01-02-data-kafka-delivery.md",
+      "permalink": "/topics/data-kafka-delivery/",
+      "github_status": "complete",
+      "notion_status": "pending",
+      "blog_status": "pending",
+      "github_url": "https://github.com/js05157/cs-interview/blob/master/Data-Engineering/Kafka/data-kafka-delivery.md",
+      "notion_page_id": null,
+      "notion_url": null,
+      "blog_url": "https://js05157.github.io/cs-interview/topics/data-kafka-delivery/",
+      "published_date": "2027-01-02",
+      "content_hash": "cdd135a9ea7e6c8d30e29f6abd8f2a8e7b826d16047ba4cdc9f512d10e6753fe",
+      "assets": [
+        {
+          "source": "assets/diagrams/data-kafka-delivery.svg",
+          "target": "blog/assets/diagrams/data-kafka-delivery.svg",
+          "sha256": "07d841c0bf8c584a139b7f13a7832d078db7f6c1850b882623ba6099f2f21dcf"
+        }
+      ],
+      "source_content_hash": "0ffb0aabfb00f4a494f9e4202978d8027030fa4e0ce519db35e32eaadc1a0ec1",
+      "render_version": 3
     }
   },
   "notion_hierarchy": {

@@ -2,7 +2,7 @@
 Computer Science interview notes and a technical blog focused on Java, Spring, backend development, and software engineering.
 
 <!-- CS-PUBLISHER:START -->
-## CS 학습 기록 · 62개
+## CS 학습 기록 · 63개
 
 [기술 블로그](https://js05157.github.io/cs-interview/)
 
@@ -10,11 +10,11 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 
 ### 최근 게시 문서
 
+- 2027-01-02 · [Kafka 전달 의미와 중복 처리](Data-Engineering/Kafka/data-kafka-delivery.md)
 - 2027-01-01 · [멱등성과 중복 요청 처리](Software-Architecture/API/arch-idempotency.md)
 - 2026-12-31 · [최단 경로와 다익스트라](Algorithm/Graph/algo-shortest-path.md)
 - 2026-12-30 · [트라이와 접두사 탐색](Data-Structure/Tree/ds-trie.md)
 - 2026-12-29 · [요청 검증과 예외 응답](Spring/Spring-MVC/spring-validation.md)
-- 2026-12-28 · [예외 처리와 자원 관리](Java/Language/java-exceptions.md)
 
 ### 운영체제 · 10개
 
@@ -102,8 +102,9 @@ Computer Science interview notes and a technical blog focused on Java, Spring, b
 - [컨테이너 자원과 격리](DevOps/Container/devops-container-resources.md)
 - [Docker 이미지와 컨테이너](DevOps/Container/devops-docker.md)
 
-### 데이터 엔지니어링 · 3개
+### 데이터 엔지니어링 · 4개
 
+- [Kafka 전달 의미와 중복 처리](Data-Engineering/Kafka/data-kafka-delivery.md)
 - [Kafka Consumer Group과 리밸런싱](Data-Engineering/Kafka/data-kafka-consumers.md)
 - [Kafka 파티션과 로그](Data-Engineering/Kafka/data-kafka-storage.md)
 - [배치와 스트림 처리](Data-Engineering/Pipeline/data-batch-stream.md)
